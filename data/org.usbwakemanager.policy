@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <action id="org.usbwakemanager.configure">
+    <description>Choose which USB devices may wake the system</description>
+    <message>Authentication is required to change which USB devices may wake the system</message>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <!-- No password for the user sitting at the computer. -->
+      <allow_active>yes</allow_active>
+    </defaults>
+  </action>
+</policyconfig>

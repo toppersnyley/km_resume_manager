@@ -1,0 +1,21 @@
+[Unit]
+Description=Remember which USB keyboards and mice may wake the system
+
+[Service]
+Type=dbus
+BusName=org.usbwakemanager.Manager
+ExecStart=/usr/bin/python3 /usr/lib/usb-wake-manager/daemon.py
+Restart=on-failure
+StateDirectory=usb-wake-manager
+
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX AF_NETLINK
+
+[Install]
+WantedBy=multi-user.target

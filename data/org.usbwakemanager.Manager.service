@@ -1,0 +1,5 @@
+[D-BUS Service]
+Name=org.usbwakemanager.Manager
+Exec=/bin/false
+User=root
+SystemdService=usb-wake-manager.service

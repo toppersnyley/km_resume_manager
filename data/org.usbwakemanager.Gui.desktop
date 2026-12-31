@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=USB Wake-up
+Comment=Choose which USB keyboards and mice may wake the computer
+Exec=usb-wake-manager
+Icon=input-keyboard
+Categories=Settings;HardwareSettings;GTK;
+Keywords=usb;wake;suspend;sleep;keyboard;mouse;
+StartupNotify=true
